@@ -14,6 +14,14 @@
 </p>
 
 <p align="center">
+  <a href="https://sachin07-a.github.io/UI-PAGE-2/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+<p align="center">
+  🔗 <strong>Live Link:</strong> <a href="https://sachin07-a.github.io/UI-PAGE-2/">https://sachin07-a.github.io/UI-PAGE-2/</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Layout-CSS%20Flexbox-orange?style=for-the-badge" alt="Flexbox" />
